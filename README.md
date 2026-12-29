@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="Rameez-Ali-bottom-wave.gif" width="100%" height="300" alt="Rameez Ali" />
+<img src="Rameez-Ali-bottom-wave (2).gif" width="100%" alt="Rameez Ali" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Aspiring+Web+Developer;Learning+Python%2C+AI+%26+Data+Science;Building+projects+and+growing+every+day;Curious+mind.+Consistent+progress." alt="Animated typing introduction" />
 
