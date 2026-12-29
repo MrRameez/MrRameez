@@ -1,6 +1,6 @@
-<div align="center">
+ <div align="center">
 
-<img src="profile-banner.gif" width="100%" alt="Rameez Ali" />
+<img src="Rameez-Ali-bottom-wave.gif" width="100%" height="300" alt="Rameez Ali" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Aspiring+Web+Developer;Learning+Python%2C+AI+%26+Data+Science;Building+projects+and+growing+every+day;Curious+mind.+Consistent+progress." alt="Animated typing introduction" />
 
@@ -51,6 +51,7 @@ I believe in learning by doing: understand the concept, build something useful, 
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrRameez&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&ring_color=2563EB" alt="Rameez's GitHub statistics" />
+
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrRameez&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=E2E8F0" alt="Most used programming languages" />
 
 <br/>
